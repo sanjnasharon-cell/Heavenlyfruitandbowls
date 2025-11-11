@@ -1,0 +1,82 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heavenly Fruit & Bowls</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Heavenly Fruit & Bowls.co</h1>
+    <p class="tagline">Pure. Fresh. Heavenly.</p>
+    <p class="launching-soon">✨ Launching Soon ✨</p>
+    <a href="https://www.instagram.com/p/DQ6-XBpknly/?igsh=MTNmeThhM3RyeGUwNA==" target="_blank" class="logo-link">🍑 Click here for logo</a>
+  </header>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-columns">
+      <div>
+        <h3>Fruits 🍎</h3>
+        <ul>
+          <li>Apple</li>
+          <li>Banana</li>
+          <li>Mango</li>
+          <li>Pineapple</li>
+          <li>Kiwi</li>
+          <li>Papaya</li>
+          <li>Watermelon</li>
+          <li>Strawberry</li>
+          <li>Dragon Fruit</li>
+          <li>Orange</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Veggies 🥕</h3>
+        <ul>
+          <li>Carrot</li>
+          <li>Beetroot</li>
+          <li>Cucumber</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sprouts 🌱</h3>
+        <ul>
+          <li>Green Gram</li>
+          <li>Chickpeas</li>
+          <li>Lentils</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Juices 🥤</h3>
+        <ul>
+          <li>Orange Juice</li>
+          <li>Watermelon Juice</li>
+          <li>Pineapple Juice</li>
+          <li>Mixed Fruit Juice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sticker">🍓 Prices will be displayed soon</div>
+  </section>
+
+  <section class="subscription">
+    <p>✨ Monthly subscription bowls are also available in Small, Medium & Large sizes ✨</p>
+  </section>
+
+  <footer>
+    <div class="contact">
+      <p>📞 9392834562 | ✉️ heavenlyfruitandbowls@gmail.com</p>
+      <a href="contact.html" class="contact-button">📬 Contact here for more details</a>
+    </div>
+    <div class="social">
+      <a href="https://www.instagram.com/heavenlyfruitandbowls.co" target="_blank" class="instagram-button">📸 Follow us on Instagram</a>
+    </div>
+  </footer>
+</body>
+</html>

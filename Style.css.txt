@@ -1,0 +1,136 @@
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #ffe5d9, #ffd6c0);
+  margin: 0;
+  color: #4a2c2a;
+  text-align: center;
+}
+
+header {
+  padding: 2rem;
+  background: #fff5f0b8;
+  border-bottom: 2px solid #ffc8a2;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #e97b64;
+}
+
+.tagline {
+  font-style: italic;
+  color: #ad4d3a;
+}
+
+.launching-soon {
+  font-weight: bold;
+  color: #ff6f61;
+  margin: 1rem 0;
+}
+
+.logo-link {
+  background: #ff9e80;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.logo-link:hover {
+  background: #ff784e;
+}
+
+.menu {
+  padding: 2rem;
+}
+
+.menu h2 {
+  font-size: 2rem;
+  color: #d25a45;
+}
+
+.menu-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.menu-columns div {
+  background: #fff7f3;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu h3 {
+  color: #ff6f61;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin: 0.4rem 0;
+}
+
+.sticker {
+  display: inline-block;
+  background: #ffb6a2;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  font-weight: bold;
+  margin-top: 2rem;
+}
+
+.subscription {
+  background: #ffeae0;
+  padding: 1rem;
+  font-weight: bold;
+  color: #b25035;
+  border-top: 2px dashed #ffc8a2;
+}
+
+footer {
+  background: #ffd8c2;
+  padding: 2rem;
+  border-top: 2px solid #ffc8a2;
+}
+
+.contact-button,
+.instagram-button {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #ff9e80;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-button:hover,
+.instagram-button:hover {
+  background: #ff784e;
+}
+
+.contact-page {
+  padding: 2rem;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  text-decoration: none;
+  background: #ff9e80;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
